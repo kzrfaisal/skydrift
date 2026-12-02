@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b1220" />
+    <meta name="description" content="SKYDRIFT — a free-world FPV drone simulator. Fly, race and explore in your browser." />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="SKYDRIFT" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+    <title>SKYDRIFT — FPV Drone Simulator</title>
+    <style>html,body{background:#0b1220;height:100%;margin:0;overflow:hidden}#loading{z-index:100;color:#eaf2ff;background:radial-gradient(120% 120% at 50% 20%,#17304f 0%,#0b1220 60%);flex-direction:column;justify-content:center;align-items:center;gap:22px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;transition:opacity .5s;display:flex;position:fixed;inset:0}#loading.done{opacity:0;pointer-events:none}#loading h1{letter-spacing:.08em;margin:0;font-size:clamp(38px,9vw,84px);font-style:italic;font-weight:900}#loading h1 span{color:#2dffc2}#loading .bar{background:#ffffff1f;border-radius:3px;width:min(420px,62vw);height:6px;overflow:hidden}#loading .fill{background:linear-gradient(90deg,#2dffc2,#5ab8ff);width:0%;height:100%;transition:width .25s}#loading .tip{opacity:.65;letter-spacing:.04em;text-align:center;min-height:1.2em;padding:0 20px;font-size:13px}</style>
+    <script type="module" crossorigin src="./assets/index-CGY79PF6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-tiIKBs0W.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+      <div id="touch-root"></div>
+      <div id="hud" class="hidden"></div>
+      <div id="ui"></div>
+      <div id="debug" class="hidden"></div>
+      <div id="rotate"><div class="rotate-icon"></div><p>Rotate your phone to landscape</p></div>
+    </div>
+    <div id="loading" role="status" aria-live="polite">
+      <h1>SKY<span>DRIFT</span></h1>
+      <div class="bar"><div class="fill" id="loading-fill"></div></div>
+      <div class="tip" id="loading-tip">Spinning up the motors…</div>
+    </div>
+  </body>
+</html>
